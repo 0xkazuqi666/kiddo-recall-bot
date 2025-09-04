@@ -3,7 +3,7 @@ import { z } from "zod";
 
 const tradeStep = createStep({
   id: "run-recall-agent",
-  description: "Invoke K a z u Q i to place one sandbox trade (70:30 strategy)",
+  description: "Invoke Kiddo to place exactly one trade (70:30 strategy, regime-aware).",
   inputSchema: z.void(),
   outputSchema: z.object({
     result: z.string(),
@@ -16,7 +16,7 @@ const tradeStep = createStep({
       {
         role: "user",
         content:
-          "Execute one trade now using your 70:30 strategy. Decide swing or scalp and size accordingly. Use recall-trade tool for the swap.",
+          "Execute ONE trade now using your 70:30 strategy. Decide swing or scalp and size accordingly. Use recall-trade tool for the swap. Keep reasoning concise.",
       },
     ]);
 
